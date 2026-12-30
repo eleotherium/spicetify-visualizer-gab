@@ -1,3 +1,5 @@
+> Versão modificada do [Spicetify Visualizer](https://github.com/Konsl/spicetify-visualizer), de [Konsl](https://github.com/Konsl). O projeto original e quase todo o código são dele; aqui ficam só as minhas alterações.
+
 # Spicetify Visualizer
 formerly NCS Visualizer
 
